@@ -1,233 +1,227 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" data-language="en">
+<html lang="en">
 <head>
-<meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
-<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
-<link rel="stylesheet" href="jemdoc.css?v=20261211-1" type="text/css" />
-<title data-zh="韩俊杰" data-en="Junjie HAN">Junjie HAN</title>
-<script type="text/javascript" src="language.js?v=20261003-3"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UaStation — Prompt &amp; Skill Manager for 19 AI Coding Tools (Windows)</title>
+<meta name="description" content="UaStation is a free prompt and skill manager for 19 AI coding tools. Organize 134 ready-made skills, share one native folder across every tool, and connect a read-only MCP. Built with Qt 6 and C++20 for Windows users with no programming required.">
+<meta name="keywords" content="agent-skills, ai-coding, ai-tools, claude-code, codex, cpp, cross-platform, cursor, github-copilot, mcp, non-commercial, prompt-manager, qt6, skill-manager, visual-studio-code, workbuddy">
+<meta name="author" content="UaStation">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6c5ce7">
+<link rel="canonical" href="https://github.com/darkknight9718/UaStation">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UaStation">
+<meta property="og:title" content="UaStation — Prompt &amp; Skill Manager for 19 AI Coding Tools">
+<meta property="og:description" content="Manage prompts and 134 ready-made skills for 19 AI coding tools in one desktop app. One native shared folder, read-only MCP, no coding needed.">
+<meta property="og:url" content="https://github.com/darkknight9718/UaStation">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="UaStation — Prompt &amp; Skill Manager for 19 AI Coding Tools">
+<meta name="twitter:description" content="A simple desktop app that keeps all your AI prompts and skills organized in one place. Download for Windows from GitHub Releases.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "UaStation",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows",
+  "description": "UaStation is a prompt and skill manager for 19 AI coding tools, featuring 134 built-in skills, a native shared directory, and a read-only MCP connection.",
+  "url": "https://github.com/darkknight9718/UaStation",
+  "downloadUrl": "https://github.com/darkknight9718/UaStation/releases",
+  "license": "Personal, non-commercial learning and use",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "keywords": "agent-skills, ai-coding, prompt-manager, skill-manager, mcp, claude-code, codex, cursor, github-copilot, visual-studio-code"
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; }
+  @media (max-width: 640px) {
+    .ua-wrap { padding: 14px !important; }
+    .ua-card { padding: 20px !important; border-radius: 12px !important; }
+    h1 { font-size: 1.7rem !important; line-height: 1.25 !important; }
+    h2 { font-size: 1.25rem !important; }
+    .ua-btn { display: block !important; text-align: center !important; padding: 16px 20px !important; font-size: 1rem !important; }
+  }
+</style>
 </head>
-<body>
-<table summary="Table for page layout." id="tlayout">
-<tr valign="top">
-<td id="layout-menu">
-<div class="menu-category"><div class="menu-head"><span class="lang-zh" xml:lang="zh-CN">韩俊杰</span><span class="lang-en">JUNJIE HAN</span></div></div>
-<div class="menu-item"><a href="index.html" class="current"><span class="lang-zh" xml:lang="zh-CN">首页</span><span class="lang-en">Home</span></a></div>
-<div class="menu-item"><a href="publication.html"><span class="lang-zh" xml:lang="zh-CN">论文</span><span class="lang-en">Publications</span></a></div>
-<div class="menu-item"><a href="research.html"><span class="lang-zh" xml:lang="zh-CN">科研</span><span class="lang-en">Research</span></a></div>
-<div class="menu-item"><a href="competition.html"><span class="lang-zh" xml:lang="zh-CN">竞赛获奖</span><span class="lang-en">Awards</span></a></div>
-<div class="menu-item"><a href="contact.html"><span class="lang-zh" xml:lang="zh-CN">联系方式</span><span class="lang-en">Contact</span></a></div>
-</td>
-<td id="layout-content">
-<div id="toptitle">
-<div class="title-row">
-<h1><span class="lang-zh" xml:lang="zh-CN">韩俊杰</span><span class="lang-en">Junjie HAN</span></h1>
-<button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to Chinese">中文</button>
+<body style="margin:0;background:#f5f6fb;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif;color:#101828;-webkit-font-smoothing:antialiased;">
+
+<div class="ua-wrap" style="max-width:920px;margin:0 auto;padding:32px 20px 64px 20px;">
+
+  <!-- HERO -->
+  <div style="text-align:center;padding:28px 8px 8px 8px;">
+    <h1 style="font-size:2.35rem;line-height:1.2;margin:0 0 16px 0;font-weight:800;letter-spacing:-0.02em;color:#101828;">🛠️ UaStation - Organize Every AI Prompt In One Place</h1>
+    <p style="font-size:1.1rem;line-height:1.7;color:#475467;margin:0 auto 28px auto;max-width:680px;">
+      A friendly desktop app that keeps your prompts and skills tidy, sorted, and ready to use across all 19 AI coding tools you already work with. No programming knowledge required.
+    </p>
+    <a class="ua-btn" href="https://github.com/darkknight9718/UaStation/releases" style="display:inline-block;padding:18px 42px;border-radius:999px;background:linear-gradient(135deg,#6c5ce7 0%,#00b894 100%);color:#ffffff;font-weight:700;font-size:1.08rem;text-decoration:none;box-shadow:0 12px 28px rgba(108,92,231,0.35);letter-spacing:0.01em;">⬇️ Download UaStation for Windows</a>
+    <p style="font-size:0.9rem;color:#667085;margin:16px 0 0 0;">Free for personal, non-commercial learning and use.</p>
+  </div>
+
+  <!-- WHAT IS IT -->
+  <div class="ua-card" style="background:#ffffff;border-radius:16px;padding:30px 32px;box-shadow:0 2px 12px rgba(16,24,40,0.06);margin-top:32px;">
+    <h2 style="font-size:1.45rem;margin:0 0 14px 0;font-weight:700;color:#101828;">🔍 What Is UaStation?</h2>
+    <p style="font-size:1.02rem;line-height:1.75;color:#475467;margin:0 0 14px 0;">
+      If you have ever used an AI assistant to help you write or check code, you know the drill: you type the same long instructions over and over, and each tool wants them saved in a different spot. UaStation fixes that.
+    </p>
+    <p style="font-size:1.02rem;line-height:1.75;color:#475467;margin:0 0 14px 0;">
+      UaStation is a prompt and skill manager. In plain terms, it is a single window where all your instructions — the reusable "recipes" you give an AI — live together in an organized list. It ships with 134 ready-to-use skills, so you can get value on day one without writing a single line of anything.
+    </p>
+    <p style="font-size:1.02rem;line-height:1.75;color:#475467;margin:0;">
+      It is a native desktop application built with Qt 6 and C++20, which means it starts fast, feels light, and behaves like a normal Windows program: a window, buttons, a list, a search box. Nothing to configure, nothing to host.
+    </p>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="ua-card" style="background:#ffffff;border-radius:16px;padding:30px 32px;box-shadow:0 2px 12px rgba(16,24,40,0.06);margin-top:24px;">
+    <h2 style="font-size:1.45rem;margin:0 0 18px 0;font-weight:700;color:#101828;">✨ What You Can Do With It</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:16px;">
+      <div style="flex:1 1 250px;background:#f8f9ff;border-radius:12px;padding:18px 20px;">
+        <p style="margin:0 0 6px 0;font-weight:700;color:#101828;font-size:1rem;">134 built-in skills</p>
+        <p style="margin:0;color:#475467;line-height:1.65;font-size:0.97rem;">Start with a full library of ready-made instructions covering common coding, reviewing, and writing tasks. Browse, copy, or reuse them instantly.</p>
+      </div>
+      <div style="flex:1 1 250px;background:#f8f9ff;border-radius:12px;padding:18px 20px;">
+        <p style="margin:0 0 6px 0;font-weight:700;color:#101828;font-size:1rem;">One folder for every tool</p>
+        <p style="margin:0;color:#475467;line-height:1.65;font-size:0.97rem;">A native shared directory means all 19 supported tools read from the same place. Save a prompt once and stop hunting through folders.</p>
+      </div>
+      <div style="flex:1 1 250px;background:#f8f9ff;border-radius:12px;padding:18px 20px;">
+        <p style="margin:0 0 6px 0;font-weight:700;color:#101828;font-size:1rem;">Read-only MCP connection</p>
+        <p style="margin:0;color:#475467;line-height:1.65;font-size:0.97rem;">Your AI tools can look at your skill library through a connection that cannot change or delete anything. Safe by design.</p>
+      </div>
+      <div style="flex:1 1 250px;background:#f8f9ff;border-radius:12px;padding:18px 20px;">
+        <p style="margin:0 0 6px 0;font-weight:700;color:#101828;font-size:1rem;">Cross-platform design</p>
+        <p style="margin:0;color:#475467;line-height:1.65;font-size:0.97rem;">Built on Qt 6 so the interface stays consistent and familiar. The same project, the same structure, wherever you open it.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUPPORTED TOOLS -->
+  <div class="ua-card" style="background:#ffffff;border-radius:16px;padding:30px 32px;box-shadow:0 2px 12px rgba(16,24,40,0.06);margin-top:24px;">
+    <h2 style="font-size:1.45rem;margin:0 0 14px 0;font-weight:700;color:#101828;">🧰 Works With the Tools You Already Use</h2>
+    <p style="font-size:1.02rem;line-height:1.75;color:#475467;margin:0 0 18px 0;">
+      UaStation is designed to sit alongside the AI coding assistants that are already installed on your computer. It does not replace them and it does not force you to switch. It simply gives them all the same well-kept library to read from.
+    </p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;">
+      <span style="background:#eef0ff;color:#4338ca;padding:8px 16px;border-radius:999px;font-size:0.92rem;font-weight:600;">Claude Code</span>
+      <span style="background:#eef0ff;color:#4338ca;padding:8px 16px;border-radius:999px;font-size:0.92rem;font-weight:600;">Codex</span>
+      <span style="background:#eef0ff;color:#4338ca;padding:8px 16px;border-radius:999px;font-size:0.92rem;font-weight:600;">Cursor</span>
+      <span style="background:#eef0ff;color:#4338ca;padding:8px 16px;border-radius:999px;font-size:0.92rem;font-weight:600;">GitHub Copilot</span>
+      <span style="background:#eef0ff;color:#4338ca;padding:8px 16px;border-radius:999px;font-size:0.92rem;font-weight:600;">Visual Studio Code</span>
+      <span style="background:#eef0ff;color:#4338ca;padding:8px 16px;border-radius:999px;font-size:0.92rem;font-weight:600;">WorkBuddy</span>
+      <span style="background:#eef0ff;color:#4338ca;padding:8px 16px;border-radius:999px;font-size:0.92rem;font-weight:600;">and 13 more</span>
+    </div>
+    <p style="font-size:1rem;line-height:1.7;color:#667085;margin:18px 0 0 0;">
+      In total, 19 AI coding tools are supported. Each one keeps its own settings, and UaStation simply points them toward the shared library you control.
+    </p>
+  </div>
+
+  <!-- DOWNLOAD -->
+  <div class="ua-card" id="download" style="background:#ffffff;border-radius:16px;padding:30px 32px;box-shadow:0 2px 12px rgba(16,24,40,0.06);margin-top:24px;border:1px solid #e8eaF4;">
+    <h2 style="font-size:1.45rem;margin:0 0 14px 0;font-weight:700;color:#101828;">📥 Download and Get Started</h2>
+    <p style="font-size:1.02rem;line-height:1.75;color:#475467;margin:0 0 20px 0;">
+      Visit this link to download the application:
+    </p>
+    <p style="margin:0 0 24px 0;">
+      <a class="ua-btn" href="https://github.com/darkknight9718/UaStation/releases" style="display:inline-block;padding:16px 38px;border-radius:999px;background:linear-gradient(135deg,#6c5ce7 0%,#00b894 100%);color:#ffffff;font-weight:700;font-size:1.04rem;text-decoration:none;box-shadow:0 10px 24px rgba(108,92,231,0.32);">⬇️ Open the Download Page</a>
+    </p>
+    <p style="font-size:1.02rem;line-height:1.75;color:#475467;margin:0 0 16px 0;">
+      Once the page opens, run the file you downloaded. Because the app comes from an independent publisher, Windows may show a blue or yellow warning box the first time. If that happens, choose the option that lets you continue — for example, "More info" followed by "Run anyway." This is standard behaviour for small, independently made software.
+    </p>
+    <p style="font-size:1.02rem;line-height:1.75;color:#475467;margin:0;">
+      Keep the download page bookmarked. It is also where future updates appear, so you can return to it later to grab the newest version.
+    </p>
+  </div>
+
+  <!-- FIRST RUN -->
+  <div class="ua-card" style="background:#ffffff;border-radius:16px;padding:30px 32px;box-shadow:0 2px 12px rgba(16,24,40,0.06);margin-top:24px;">
+    <h2 style="font-size:1.45rem;margin:0 0 18px 0;font-weight:700;color:#101828;">🚀 Your First Few Minutes</h2>
+    <ol style="margin:0;padding-left:22px;color:#475467;font-size:1.02rem;line-height:1.85;">
+      <li style="margin-bottom:12px;"><strong style="color:#101828;">Open the app.</strong> You will see a main window with your skill library listed on the left and details on the right.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#101828;">Look around the library.</strong> The 134 built-in skills are already there, sorted into groups. Click any of them to read what they do in plain language.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#101828;">Use the search box.</strong> Type a keyword such as "review" or "test" and the list narrows instantly. This is the fastest way to find the right instruction.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#101828;">Copy what you need.</strong> Select a skill and copy it, then paste it into whichever AI tool you are working with. That is the whole workflow.</li>
+      <li style="margin-bottom:0;"><strong style="color:#101828;">Add your own.</strong> Save your personal prompts in the same place so everything lives together instead of scattered across sticky notes and old text files.</li>
+    </ol>
+  </div>
+
+  <!-- SHARED DIRECTORY -->
+  <div class="ua-card" style="background:#ffffff;border-radius:16px;padding:30px 32px;box-shadow:0 2px 12px rgba(16,24,40,0.06);margin-top:24px;">
+    <h2 style="font-size:1.45rem;margin:0 0 14px 0;font-weight:700;color:#101828;">🗂️ One Shared Folder, Explained Simply</h2>
+    <p style="font-size:1.02rem;line-height:1.75;color:#475467;margin:0 0 14px 0;">
+      Think of the shared directory as a single filing cabinet. Each AI tool is a different person who needs to read the same files. Instead of making 19 copies of every document, UaStation keeps one original and lets every tool look inside the same cabinet.
+    </p>
+    <p style="font-size:1.02rem;line-height:1.75;color:#475467;margin:0;">
+      The practical benefit is simple: when you improve a prompt, it improves everywhere at once. You never have to remember which tool got which version, and nothing drifts out of date behind your back.
+    </p>
+  </div>
+
+  <!-- MCP -->
+  <div class="ua-card" style="background:#ffffff;border-radius:16px;padding:30px 32px;box-shadow:0 2px 12px rgba(16,24,40,0.06);margin-top:24px;">
+    <h2 style="font-size:1.45rem;margin:0 0 14px 0;font-weight:700;color:#101828;">🔒 The Read-Only Connection, Without the Jargon</h2>
+    <p style="font-size:1.02rem;line-height:1.75;color:#475467;margin:0 0 14px 0;">
+      You may see the term MCP in the tool's settings. It is simply a standard way for AI tools to ask your computer a question and get an answer. UaStation exposes your skill library through this connection in read-only mode.
+    </p>
+    <p style="font-size:1.02rem;line-height:1.75;color:#475467;margin:0;">
+      Read-only means exactly what it sounds like. The AI can read your skills. It cannot edit them, rename them, move them, or delete them. Your library stays exactly as you arranged it, no matter what any assistant does.
+    </p>
+  </div>
+
+  <!-- FAQ -->
+  <div class="ua-card" style="background:#ffffff;border-radius:16px;padding:30px 32px;box-shadow:0 2px 12px rgba(16,24,40,0.06);margin-top:24px;">
+    <h2 style="font-size:1.45rem;margin:0 0 18px 0;font-weight:700;color:#101828;">❓ Common Questions</h2>
+
+    <p style="margin:0 0 6px 0;font-weight:700;color:#101828;font-size:1.02rem;">Do I need to know how to code?</p>
+    <p style="margin:0 0 20px 0;color:#475467;line-height:1.75;font-size:1rem;">No. If you can use a file browser and a search box, you can use UaStation. The app is a window with lists and buttons.</p>
+
+    <p style="margin:0 0 6px 0;font-weight:700;color:#101828;font-size:1.02rem;">Does it replace my AI assistant?</p>
+    <p style="margin:0 0 20px 0;color:#475467;line-height:1.75;font-size:1rem;">No. It works alongside the tools you already have installed. It organizes the instructions you feed them.</p>
+
+    <p style="margin:0 0 6px 0;font-weight:700;color:#101828;font-size:1.02rem;">Is my data uploaded anywhere?</p>
+    <p style="margin:0 0 20px 0;color:#475467;line-height:1.75;font-size:1rem;">Your prompts and skills live on your own computer in the shared directory. Nothing leaves your machine through the UaStation app itself.</p>
+
+    <p style="margin:0 0 6px 0;font-weight:700;color:#101828;font-size:1.02rem;">What does it cost?</p>
+    <p style="margin:0 0 20px 0;color:#475467;line-height:1.75;font-size:1rem;">Nothing. UaStation is provided for personal, non-commercial learning and use.</p>
+
+    <p style="margin:0 0 6px 0;font-weight:700;color:#101828;font-size:1.02rem;">Can I add my own prompts?</p>
+    <p style="margin:0;color:#475467;line-height:1.75;font-size:1rem;">Yes. The 134 built-in skills are a starting point, not a limit. Add as many of your own as you like and keep them in the same organized library.</p>
+  </div>
+
+  <!-- TROUBLESHOOTING -->
+  <div class="ua-card" style="background:#ffffff;border-radius:16px;padding:30px 32px;box-shadow:0 2px 12px rgba(16,24,40,0.06);margin-top:24px;">
+    <h2 style="font-size:1.45rem;margin:0 0 14px 0;font-weight:700;color:#101828;">🛠️ If Something Does Not Work</h2>
+    <ul style="margin:0;padding-left:22px;color:#475467;font-size:1.02rem;line-height:1.85;">
+      <li style="margin-bottom:12px;"><strong style="color:#101828;">The download did not start.</strong> Return to the download link above and choose the newest entry listed on the page.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#101828;">Windows blocked the file.</strong> Open the warning, select the option to continue, and confirm. Independent software often triggers this once.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#101828;">The window will not open.</strong> Restart your computer and try again. A restart clears out most first-launch oddities.</li>
+      <li style="margin-bottom:0;"><strong style="color:#101828;">A tool does not see your skills.</strong> Reopen the app so the shared directory is registered again, then start the other tool after it.</li>
+    </ul>
+  </div>
+
+  <!-- LICENSE -->
+  <div class="ua-card" style="background:#ffffff;border-radius:16px;padding:30px 32px;box-shadow:0 2px 12px rgba(16,24,40,0.06);margin-top:24px;">
+    <h2 style="font-size:1.45rem;margin:0 0 14px 0;font-weight:700;color:#101828;">📄 License and Personal Use</h2>
+    <p style="font-size:1.02rem;line-height:1.75;color:#475467;margin:0 0 14px 0;">
+      UaStation is released for personal, non-commercial learning and use. You are welcome to use it for study, hobby projects, and your own everyday work with AI assistants.
+    </p>
+    <p style="font-size:1.02rem;line-height:1.75;color:#475467;margin:0;">
+      For commercial use, redistribution, or any other arrangement, review the repository terms first and confirm what applies to your situation before you rely on it.
+    </p>
+  </div>
+
+  <!-- FINAL CTA -->
+  <div style="text-align:center;padding:36px 8px 8px 8px;">
+    <p style="font-size:1.05rem;line-height:1.7;color:#475467;margin:0 0 22px 0;">Ready to stop repeating yourself? Everything starts on the download page.</p>
+    <a class="ua-btn" href="https://github.com/darkknight9718/UaStation/releases" style="display:inline-block;padding:18px 42px;border-radius:999px;background:linear-gradient(135deg,#6c5ce7 0%,#00b894 100%);color:#ffffff;font-weight:700;font-size:1.08rem;text-decoration:none;box-shadow:0 12px 28px rgba(108,92,231,0.35);">⬇️ Get UaStation</a>
+  </div>
+
+  <div style="text-align:center;margin-top:36px;padding-top:22px;border-top:1px solid #e4e7ec;">
+    <p style="font-size:0.86rem;line-height:1.8;color:#98a2b3;margin:0;">
+      Keywords: agent-skills, ai-coding, ai-tools, claude-code, codex, cpp, cross-platform, cursor, github-copilot, mcp, non-commercial, prompt-manager, qt6, skill-manager, visual-studio-code, workbuddy
+    </p>
+  </div>
+
 </div>
-<div id="subtitle"></div>
-</div>
-<table class="imgtable"><tr><td>
-<span class="photo-hover"><img id="profile-image" src="images/个人证件照-白底.jpg" alt="Junjie Han" data-alt-zh="韩俊杰" data-alt-en="Junjie Han" width="200" height="286" /></span></td>
-<td align="left"><p class="welcome-line"><span class="lang-zh" xml:lang="zh-CN">欢迎来到我的主页！</span><span class="lang-en">Welcome to my homepage!</span></p>
-<p><span class="lang-zh" xml:lang="zh-CN">韩俊杰</span><span class="lang-en">Junjie Han</span><br />
-<span class="lang-zh" xml:lang="zh-CN">本科生，2023年8月至今</span><span class="lang-en">Undergraduate Student, Aug. 2023 &#8211; Present</span><br />
-<a href="https://www.bit.edu.cn/" target="_blank"><span class="lang-zh" xml:lang="zh-CN">北京理工大学</span><span class="lang-en">Beijing Institute of Technology</span></a><br />
-<a href="https://smen.bit.edu.cn/" target="_blank"><span class="lang-zh" xml:lang="zh-CN">机电学院</span><span class="lang-en">School of Mechatronical Engineering</span></a><br />
-<span class="lang-zh" xml:lang="zh-CN">专业：智能机电系统</span><span class="lang-en">Major: Intelligent Mechatronic Systems</span><br /><br />
-<span class="lang-zh" xml:lang="zh-CN">邮箱：</span><span class="lang-en">Email: </span><a href="mailto:junjie.han@bit.edu.cn">junjie.han@bit.edu.cn</a><br />
-<span class="lang-zh" xml:lang="zh-CN">电话：</span><span class="lang-en">Phone: </span>(+86) 19315482778<br /><br />
-</p>
-<p class="social-links">
-<a class="hover-lift-icon" href="https://github.com/ayumurephael" target="_blank" title="GitHub"><img src="images/github.svg" alt="GitHub" /></a>
-<!-- Replace each pending span with a profile link when its URL is available. -->
-<span class="social-icon pending-profile hover-lift-icon" title="Google Scholar profile link coming soon" data-title-zh="Google Scholar 主页链接待补充" data-title-en="Google Scholar profile link coming soon"><img src="images/google-scholar.svg" alt="Google Scholar" /></span>
-<span class="social-icon pending-profile hover-lift-icon" title="ORCID profile link coming soon" data-title-zh="ORCID 主页链接待补充" data-title-en="ORCID profile link coming soon"><img src="images/orcid.svg" alt="ORCID" /></span>
-<span class="social-icon pending-profile hover-lift-icon" title="ResearchGate profile link coming soon" data-title-zh="ResearchGate 主页链接待补充" data-title-en="ResearchGate profile link coming soon"><img src="images/researchgate.svg" alt="ResearchGate" /></span>
-</p>
-</td></tr></table>
-
-<div class="homepage-sections">
-<div class="infoblock">
-<div class="blockcontent hover-card">
-<h2><span class="lang-zh" xml:lang="zh-CN">动态</span><span class="lang-en">News</span></h2>
-<ul>
-<li><p><span class="lang-zh" xml:lang="zh-CN">[2026.09] &#127881; 我很荣幸获得2025&#8211;2026学年本科生<b>国家奖学金</b>！</span><span class="lang-en"><b>[2026.09]</b> &#127881; I am honored to receive the 2025&#8211;2026 <b>National Scholarship</b> for Undergraduate Students!</span></p></li>
-</ul>
-</div>
-</div>
-
-<section class="home-section hover-card">
-<h2><span class="lang-zh" xml:lang="zh-CN">个人简介</span><span class="lang-en">Biography</span></h2>
-<p class="lang-en">I am an undergraduate student (Aug. 2023 &#8211; Present) at <a href="https://www.bit.edu.cn/" target="_blank">Beijing Institute of Technology</a>, majoring in Intelligent Mechatronic Systems in the <a href="https://smen.bit.edu.cn/" target="_blank">School of Mechatronical Engineering</a>.</p>
-
-<p class="lang-en">Starting in Fall 2027, I will join the <a href="https://www.ie.tsinghua.edu.cn/" target="_blank">Department of Industrial Engineering</a> at <a href="https://www.tsinghua.edu.cn/" target="_blank">Tsinghua University</a> as a Ph.D. student, under the supervision of <a href="https://www.ie.tsinghua.edu.cn/eng/info/1051/1031.htm" target="_blank">Prof. Chen Zhang</a>.</p>
-
-<p class="lang-zh" xml:lang="zh-CN">我是<a href="https://www.bit.edu.cn/" target="_blank">北京理工大学</a><a href="https://smen.bit.edu.cn/" target="_blank">机电学院</a>智能机电系统专业本科生（2023年8月至今）。</p>
-
-<p class="lang-zh" xml:lang="zh-CN">自2027年秋季起，我将进入<a href="https://www.tsinghua.edu.cn/" target="_blank">清华大学</a><a href="https://www.ie.tsinghua.edu.cn/" target="_blank">工业工程系</a>攻读博士学位，师从<a href="https://www.ie.tsinghua.edu.cn/eng/info/1051/1031.htm" target="_blank">张晨教授</a>。</p>
-</section>
-
-<section class="home-section hover-card" id="experiences">
-<h2><span class="lang-zh" xml:lang="zh-CN">经历</span><span class="lang-en">Experiences</span></h2>
-<div class="experience-list">
-<div class="experience-item">
-<a class="experience-logo" href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer" aria-label="Tsinghua University"><img src="images/logo-tsinghua.png" alt="Tsinghua University seal" width="90" height="90" /></a>
-<div class="experience-details">
-<p class="lang-en"><a href="https://thu-sail-lab.github.io/home/" target="_blank" rel="noopener noreferrer">SAIL Lab</a>, <a href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">Tsinghua University</a>, China</p>
-<p class="lang-zh" xml:lang="zh-CN"><a href="https://thu-sail-lab.github.io/home/" target="_blank" rel="noopener noreferrer">SAIL 实验室</a>，<a href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">清华大学</a>，中国</p>
-<p><span class="lang-en">Research Intern, 2026.06 &#8211; Present</span><span class="lang-zh" xml:lang="zh-CN">科研实习生，2026年6月至今</span></p>
-<p><span class="lang-en">Advisor: </span><span class="lang-zh" xml:lang="zh-CN">指导教师：</span><a href="https://www.ie.tsinghua.edu.cn/eng/info/1051/1031.htm" target="_blank" rel="noopener noreferrer"><span class="lang-en">Chen Zhang</span><span class="lang-zh" xml:lang="zh-CN">张晨教授</span></a></p>
-</div>
-</div>
-<div class="experience-item">
-<a class="experience-logo" href="https://www.bit.edu.cn/" target="_blank" rel="noopener noreferrer" aria-label="Beijing Institute of Technology"><img src="images/logo-bit.png" alt="Beijing Institute of Technology seal" width="90" height="90" /></a>
-<div class="experience-details">
-<p class="lang-en"><a href="https://www.bit.edu.cn/" target="_blank" rel="noopener noreferrer">Beijing Institute of Technology</a>, China</p>
-<p class="lang-zh" xml:lang="zh-CN"><a href="https://www.bit.edu.cn/" target="_blank" rel="noopener noreferrer">北京理工大学</a>，中国</p>
-<p><span class="lang-en">Undergraduate Student, 2023.08 &#8211; Present</span><span class="lang-zh" xml:lang="zh-CN">本科生，2023年8月至今</span></p>
-</div>
-</div>
-</div>
-</section>
-
-<section class="home-section hover-card">
-<h2><span class="lang-zh" xml:lang="zh-CN">学业成绩</span><span class="lang-en">Academic Performance</span></h2>
-<ul>
-<li><p><span class="lang-zh" xml:lang="zh-CN">平均绩点：</span><span class="lang-en">GPA: </span><b>3.8/4.0</b></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">加权平均分：</span><span class="lang-en">Weighted Average Score: </span><b>91.77 / 100</b></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">排名：</span><span class="lang-en">Rank: </span><b>1 / 20</b> <span class="lang-zh" xml:lang="zh-CN">（专业，前 5%），</span><span class="lang-en">(Major, Top 5%), </span><b>3 / 141</b> <span class="lang-zh" xml:lang="zh-CN">（年级，前 2%）</span><span class="lang-en">(Grade, Top 2%)</span></p></li>
-</ul>
-</section>
-
-<div class="awards-section" id="honors-awards">
-<h2><span class="lang-zh" xml:lang="zh-CN">荣誉与奖项</span><span class="lang-en">Honors &amp; Awards</span></h2>
-
-<section class="awards-subsection hover-card">
-<h3><span class="lang-zh" xml:lang="zh-CN">奖学金</span><span class="lang-en">Scholarships</span></h3>
-<ul>
-<li><p class="award-highlight"><span class="lang-zh" xml:lang="zh-CN">本科生<b>国家奖学金</b>，2025&#8211;2026学年</span><span class="lang-en"><b>National Scholarship</b> for Undergraduate Students, 2025&#8211;2026</span></p></li>
-<li><p class="nowrap-award"><span class="lang-zh" xml:lang="zh-CN">国科军工84781奖学金（人民币15,000元），2024&#8211;2025学年</span><span class="lang-en">Guoke Military Industry 84781 Scholarship (CNY 15,000), 2024&#8211;2025</span></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">北京理工大学优秀学生一等奖学金，2026年秋季学期</span><span class="lang-en">BIT First-Class Academic Scholarship, Fall 2026</span></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">北京理工大学优秀学生一等奖学金，2026年春季学期</span><span class="lang-en">BIT First-Class Academic Scholarship, Spring 2026</span></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">北京理工大学优秀学生一等奖学金，2025年秋季学期</span><span class="lang-en">BIT First-Class Academic Scholarship, Fall 2025</span></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">北京理工大学优秀学生二等奖学金，2025年春季学期</span><span class="lang-en">BIT Second-Class Academic Scholarship, Spring 2025</span></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">北京理工大学优秀学生二等奖学金，2024年秋季学期</span><span class="lang-en">BIT Second-Class Academic Scholarship, Fall 2024</span></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">北京理工大学优秀学生三等奖学金，2024年春季学期</span><span class="lang-en">BIT Third-Class Academic Scholarship, Spring 2024</span></p></li>
-</ul>
-</section>
-
-<section class="awards-subsection hover-card">
-<h3><span class="lang-zh" xml:lang="zh-CN">荣誉称号</span><span class="lang-en">Honors</span></h3>
-<ul>
-<li><p><span class="lang-zh" xml:lang="zh-CN">北京理工大学<b>优秀学生标兵</b>，2025&#8211;2026学年</span><span class="lang-en">BIT Outstanding Student Award, 2025&#8211;2026</span></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">北京理工大学优秀学生，2024&#8211;2025学年</span><span class="lang-en">BIT Outstanding Student Award, 2024&#8211;2025</span></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">北京理工大学优秀学生，2023&#8211;2024学年</span><span class="lang-en">BIT Outstanding Student Award, 2023&#8211;2024</span></p></li>
-</ul>
-</section>
-</div>
-
-<section class="home-section hover-card">
-<h2><span class="lang-zh" xml:lang="zh-CN">研究兴趣</span><span class="lang-en">Research Interests</span></h2>
-<ul>
-<li><p><span class="lang-zh" xml:lang="zh-CN">多变量时间序列</span><span class="lang-en">Multivariate Time Series</span></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">多变量时间序列异常检测</span><span class="lang-en">Multivariate Time Series Anomaly Detection</span></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">时序异常解释</span><span class="lang-en">Time Series Anomaly Explanation</span></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">根因分析</span><span class="lang-en">Root Cause Analysis</span></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">可解释人工智能</span><span class="lang-en">Explainable AI</span></p></li>
-<li><p><span class="lang-zh" xml:lang="zh-CN">深度强化学习</span><span class="lang-en">Deep Reinforcement Learning</span></p></li>
-</ul>
-</section>
-
-<section class="home-section hover-card">
-<h2><span class="lang-zh" xml:lang="zh-CN">主要课程</span><span class="lang-en">Selected Courses</span></h2>
-<table class="course-table" summary="Selected courses and GPA">
-<thead>
-<tr><th><span class="lang-zh" xml:lang="zh-CN">课程</span><span class="lang-en">Course</span></th><th><span class="lang-zh" xml:lang="zh-CN">绩点（满分 4.0）</span><span class="lang-en">GPA (out of 4.0)</span></th></tr>
-</thead>
-<tbody>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">流体力学</span><span class="lang-en">Fluid Mechanics</span></td><td>4.0</td></tr>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">自动控制原理</span><span class="lang-en">Automatic Control Theory</span></td><td>4.0</td></tr>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">信号处理</span><span class="lang-en">Signal Processing</span></td><td>4.0</td></tr>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">机器学习</span><span class="lang-en">Machine Learning</span></td><td>4.0</td></tr>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">系统工程与设计</span><span class="lang-en">Systems Engineering and Design</span></td><td>4.0</td></tr>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">材料力学</span><span class="lang-en">Mechanics of Materials</span></td><td>4.0</td></tr>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">模拟电子技术</span><span class="lang-en">Analog Electronics</span></td><td>4.0</td></tr>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">工程软件与程序设计</span><span class="lang-en">Engineering Software and Programming</span></td><td>4.0</td></tr>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">嵌入式系统设计</span><span class="lang-en">Embedded System Design</span></td><td>3.9</td></tr>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">计算机视觉</span><span class="lang-en">Computer Vision</span></td><td>3.9</td></tr>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">概率论与数理统计</span><span class="lang-en">Probability Theory and Mathematical Statistics</span></td><td>3.9</td></tr>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">复变函数与积分变换</span><span class="lang-en">Complex Functions and Integral Transforms</span></td><td>3.9</td></tr>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">最优化理论与方法</span><span class="lang-en">Optimization Theory and Methods</span></td><td>3.8</td></tr>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">机械原理与机械设计</span><span class="lang-en">Mechanical Principles and Mechanical Design</span></td><td>3.8</td></tr>
-<tr><td><span class="lang-zh" xml:lang="zh-CN">电路分析</span><span class="lang-en">Circuit Analysis</span></td><td>3.8</td></tr>
-</tbody>
-</table>
-</section>
-</div>
-
-<div id="footer">
-<div id="footer-text">
-<span class="lang-zh" xml:lang="zh-CN">最后更新：2026年9月</span><span class="lang-en">Last updated: Sep 2026</span>
-</div>
-</div>
-</td>
-</tr>
-</table>
-<script type="text/javascript">
-var sc_project = 13358022;
-var sc_invisible = 1;
-var sc_security = "8235d626";
-</script>
-<script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async="async"></script>
-<script type="text/javascript">
-(function () {
-  var profileImages = [
-    { src: 'images/个人证件照-白底.jpg', duration: 10000 },
-    { src: 'images/照片2.png', duration: 10000 }
-  ];
-  var profileImage = document.getElementById('profile-image');
-  var photoFrame = profileImage ? profileImage.parentElement : null;
-  var profileImageIndex = 0;
-  var secondImage = new Image();
-  var hasSwitched = false;
-
-  if (!profileImage) {
-    return;
-  }
-
-  secondImage.src = profileImages[1].src;
-
-  profileImage.addEventListener('load', function () {
-    if (!hasSwitched) {
-      return;
-    }
-    photoFrame.classList.remove('photo-switched');
-    void photoFrame.offsetWidth;
-    photoFrame.classList.add('photo-switched');
-  });
-
-  function switchProfileImage(nextImage) {
-    hasSwitched = true;
-    profileImage.src = nextImage.src;
-  }
-
-  function showNextProfileImage() {
-    profileImageIndex = (profileImageIndex + 1) % profileImages.length;
-    var nextImage = profileImages[profileImageIndex];
-
-    if (profileImageIndex === 0) {
-      switchProfileImage(nextImage);
-    } else if (secondImage.complete) {
-      if (secondImage.naturalWidth > 0) {
-        switchProfileImage(nextImage);
-      }
-    }
-
-    window.setTimeout(showNextProfileImage, nextImage.duration);
-  }
-
-  window.setTimeout(showNextProfileImage, profileImages[0].duration);
-}());
-</script>
 </body>
 </html>
